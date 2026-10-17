@@ -1,94 +1,408 @@
+/* ==========================================
+   TUGAS INDIVIDU 2
+   STYLE WEBSITE PROFIL MAHASISWA (TEMA MERAH)
+========================================== */
+
+
+/* ==========================================
+   1. BODY
+========================================== */
+
 body {
-    background: linear-gradient(to right, #690066, #ff94fb);
-    color: #fff;
-    font-family: 'Times New Roman', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #660000,
+        #b83d3d,
+        #ff9494
+    );
+
+    color: #333;
+
+    font-family: 'Times New Roman', serif;
+
     min-height: 100vh;
+
     display: flex;
+
     justify-content: center;
+
     align-items: center;
+
+    padding: 40px 20px;
 }
 
+
+/* ==========================================
+   2. CONTAINER PROFIL
+========================================== */
+
 .profile-container {
-    background-color: #fff;
-    color: #333;
-    max-width: 950px;
+    background-color: #ffffff;
+
+    max-width: 1100px;
+
     width: 100%;
+
     border-radius: 20px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+
     padding: 40px;
+
     display: flex;
+
     flex-direction: row;
-    align-items: center;
+
+    align-items: flex-start;
+
+    gap: 30px;
+}
+
+
+/* ==========================================
+   3. FOTO PROFIL
+========================================== */
+
+.profile-photo {
+    flex-shrink: 0;
+
+    text-align: center;
 }
 
 .profile-pic {
     width: 200px;
+
     height: 200px;
+
     object-fit: cover;
+
     border-radius: 50%;
+
     border: 5px solid #ffffff;
-    transition: transform 0.3s ease-in-out;
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease;
 }
 
 .profile-pic:hover {
     transform: scale(1.05);
 }
 
+
+/* ==========================================
+   4. DETAIL PROFIL
+========================================== */
+
 .profile-details {
     flex: 1;
-    margin-left: 30px;
+
+    min-width: 0;
 }
 
 h1 {
-    font-size: 2.5rem;
-    color: #000000;
-    font-weight: 700;
+    font-size: 2.3rem;
+
+    color: #660000;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
 }
 
 .info {
-    font-size: 1.2rem;
-    margin: 10px 0;
+    font-size: 1.15rem;
+
+    margin-bottom: 10px;
 }
+
+
+/* ==========================================
+   5. JUDUL BAGIAN
+========================================== */
+
+.section-title {
+    color: #660000;
+
+    font-size: 1.5rem;
+
+    font-weight: bold;
+
+    margin-top: 25px;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   6. TABEL
+========================================== */
 
 .table {
-    margin-top: 20px;
-    background-color: #f9f9f9;
+    margin-top: 15px;
+
+    background-color: #ffffff;
+
+    border-radius: 10px;
+
+    overflow: hidden;
 }
 
-.table thead {
-    background-color: #690066;
-    color: #fff;
+.table thead th {
+    background-color: #660000;
+
+    color: #ffffff;
+
+    padding: 12px;
+
+    text-align: center;
 }
 
-.table tbody tr:hover {
-    background-color: #e0e0e0;
+.table tbody td {
+    padding: 12px;
+
+    vertical-align: middle;
 }
+
+.table tbody tr:hover td {
+    background-color: #fcf0f0;
+}
+
+
+/* ==========================================
+   7. TOMBOL CUSTOM
+========================================== */
 
 .btn-custom {
-    background-color: #690066;
+    background-color: #660000;
+
     color: white;
-    border-radius: 50px;
+
+    border: none;
+
+    border-radius: 30px;
+
     padding: 10px 20px;
-    transition: background-color 0.3s;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
 }
 
 .btn-custom:hover {
-    background-color: #690066;
+    background-color: #a00000;
+
+    color: white;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(102, 0, 0, 0.3);
 }
 
+.btn-custom:focus-visible {
+    outline: 3px solid #ff9494;
+
+    outline-offset: 3px;
+}
+
+
+/* ==========================================
+   8. TOMBOL HAPUS
+========================================== */
+
+.btn-danger {
+    border-radius: 20px;
+
+    padding: 5px 15px;
+}
+
+
+/* ==========================================
+   9. INPUT DAN FORM
+========================================== */
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+
+    padding: 12px;
+
+    border: 1px solid #cccccc;
+
+    transition: border-color 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #660000;
+
+    box-shadow: 0 0 0 0.2rem rgba(102, 0, 0, 0.15);
+}
+
+.form-label {
+    font-weight: bold;
+
+    color: #444444;
+}
+
+
+/* ==========================================
+   10. RATA-RATA NILAI
+========================================== */
+
+.rata-rata-box {
+    background-color: #fcf0f0;
+
+    border-left: 5px solid #660000;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+
+    font-size: 1.1rem;
+}
+
+#rata-rata {
+    color: #660000;
+
+    font-weight: bold;
+
+    font-size: 1.3rem;
+
+    margin-left: 10px;
+}
+
+
+/* ==========================================
+   11. DETAIL PROFIL TAMBAHAN
+========================================== */
+
+.detail-box {
+    background-color: #fcf0f0;
+
+    border-left: 5px solid #660000;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+.detail-box h5 {
+    color: #660000;
+
+    font-weight: bold;
+}
+
+.detail-box p {
+    margin-bottom: 8px;
+}
+
+
+/* ==========================================
+   12. GARIS PEMBATAS
+========================================== */
+
+hr {
+    border: none;
+
+    border-top: 2px solid #dddddd;
+
+    margin: 30px 0;
+}
+
+
+/* ==========================================
+   13. FOOTER
+========================================== */
+
+footer {
+    border-top: 1px solid #dddddd;
+
+    padding-top: 20px;
+
+    color: #777777;
+
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+
+/* ==========================================
+   14. RESPONSIVE TABLET
+========================================== */
+
 @media (max-width: 768px) {
+
     .profile-container {
         flex-direction: column;
-        text-align: center;
+
+        align-items: center;
+
+        padding: 25px;
+    }
+
+    .profile-photo {
+        width: 100%;
     }
 
     .profile-details {
-        margin-left: 0;
-        margin-top: 20px;
+        width: 100%;
     }
 
     .profile-pic {
-        margin-bottom: 20px;
+        width: 170px;
+
+        height: 170px;
     }
+
+    h1 {
+        font-size: 2rem;
+
+        text-align: center;
+    }
+
+    .info {
+        text-align: center;
+    }
+
+}
+
+
+/* ==========================================
+   15. RESPONSIVE MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .profile-container {
+        padding: 20px;
+
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    .section-title {
+        font-size: 1.3rem;
+    }
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .btn-custom {
+        width: 100%;
+    }
+
 }
